@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC
+Random Forest (tuned),0.792,0.629,0.629,0.629,0.803
+Extra Trees,0.8,0.667,0.571,0.615,0.802
+Random Forest,0.8,0.75,0.429,0.545,0.786
+AdaBoost,0.736,0.542,0.371,0.441,0.782
+XGBoost,0.72,0.5,0.543,0.521,0.756
+LightGBM,0.736,0.531,0.486,0.507,0.754
+Decision Tree,0.728,0.514,0.543,0.528,0.695

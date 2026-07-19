@@ -1,0 +1,507 @@
+lead_id,enquiry_date,source_channel,project,micro_market,configuration,budget_band,customer_age,occupation,purchase_intent,first_response_hrs,followup_calls,brochure_downloaded,site_visit_done,converted
+RH-2653,16-02-2026,MagicBricks,Renaissance Reserva,Yelahanka,4 BHK,1.2 Cr - 1.8 Cr,37.0,Business Owner,End Use,4.3,5,1,0,0
+RH-3090,06-04-2026,Google Ads,Renaissance Reserva,Yelahanka,4 BHK,80 L - 1.2 Cr,39.0,IT / Software,End Use,3.4,5,1,1,0
+RH-2840,06-04-2026,Walk-in,Renaissance Reserva,Yelahanka,2 BHK,Below 80 L,49.0,Other Salaried,End Use,15.3,0,0,0,0
+RH-2975,25-03-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,33.0,NRI,Investment,3.3,1,1,1,0
+RH-3017,30-01-2026,Housing.com,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,53.0,Government,End Use,7.9,4,1,1,1
+RH-3054,26-04-2026,Google Ads,Renaissance Reserva,Yelahanka,4 BHK,Below 80 L,38.0,IT / Software,Investment,3.1,3,1,0,0
+RH-2909,16-04-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,46.0,Government,End Use,2.2,6,0,1,0
+RH-3038,24-02-2026,99acres,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,42.0,IT / Software,Investment,7.9,4,1,0,0
+RH-2882,16-01-2026,Housing.com,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,39.0,IT / Software,End Use,0.8,8,1,1,1
+RH-2878,14-05-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,43.0,Finance / Banking,Investment,6.9,7,0,0,0
+RH-2814,18-05-2026,Facebook,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,46.0,IT / Software,Investment,1.7,2,1,1,0
+RH-2735,04-02-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,40.0,IT / Software,End Use,1.5,3,0,0,0
+RH-2687,06-01-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,43.0,NRI,End Use,7.8,2,0,1,0
+RH-2717,14-06-2026,Instagram,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,39.0,Business Owner,End Use,2.2,2,1,0,0
+RH-2981,19-04-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,30.0,Finance / Banking,Investment,10.0,1,1,0,0
+RH-3089,25-02-2026,Housing.com,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,26.0,Other Salaried,End Use,1.9,0,1,0,0
+RH-2876,11-06-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,30.0,Business Owner,End Use,3.9,3,1,1,0
+RH-2688,14-01-2026,Walk-in,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,54.0,NRI,End Use,2.5,3,0,1,1
+RH-2933,12-04-2026,Facebook,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,36.0,IT / Software,End Use,6.5,2,0,0,0
+RH-2983,13-05-2026,Instagram,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,30.0,IT / Software,End Use,28.3,2,0,1,0
+RH-2769,19-06-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,24.0,Business Owner,Investment,7.3,1,0,0,0
+RH-2789,20-05-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,26.0,IT / Software,Investment,1.8,3,1,1,1
+RH-2857,04-04-2026,Instagram,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,39.0,IT / Software,End Use,4.7,5,0,0,0
+RH-2657,21-01-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,39.0,Government,Investment,6.6,5,0,0,0
+RH-3023,20-05-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,51.0,NRI,End Use,19.7,9,0,1,0
+RH-3057,29-03-2026,Instagram,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,32.0,Finance / Banking,End Use,,1,1,0,0
+RH-2736,01-02-2026,99acres,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,,Other Salaried,Investment,,5,1,0,0
+RH-2728,27-04-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,4 BHK,1.2 Cr - 1.8 Cr,31.0,IT / Software,End Use,3.8,4,1,0,0
+RH-2892,15-01-2026,channel partner,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,35.0,IT / Software,End Use,4.0,2,0,1,0
+RH-2683,17-01-2026,Walk-in,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,29.0,Doctor,Investment,6.2,4,1,1,0
+RH-3000,27-06-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,35.0,IT / Software,Investment,11.3,4,0,1,0
+RH-3044,01-05-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,32.0,IT / Software,End Use,12.4,5,0,1,0
+RH-3051,29-04-2026,facebook,Renaissance Reserva,Yelahanka,2 BHK,Below 80 L,42.0,Other Salaried,End Use,3.4,3,1,0,0
+RH-2978,12-03-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,Above 1.8 Cr,25.0,Business Owner,End Use,3.3,1,1,0,0
+RH-2670,21-01-2026,Walk-in,Renaissance Jagruti,Bagalur Road,3 BHK,1.2 Cr - 1.8 Cr,33.0,Other Salaried,End Use,16.2,4,0,1,1
+RH-2929,21-05-2026,Walk-in,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,46.0,Doctor,End Use,1.6,5,0,1,1
+RH-2816,05-04-2026,Instagram,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,43.0,IT / Software,Investment,3.1,1,1,0,0
+RH-2923,05-01-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3 BHK,Above 1.8 Cr,46.0,Business Owner,End Use,4.1,6,1,0,0
+RH-2993,29-01-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,4 BHK,1.2 Cr - 1.8 Cr,39.0,NRI,Investment,1.9,3,1,0,0
+RH-2859,29-04-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,4 BHK,Below 80 L,32.0,IT / Software,Investment,16.0,3,0,0,0
+RH-2613,01-02-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,36.0,,End Use,13.7,2,1,0,0
+RH-2639,29-01-2026,Housing.com,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,40.0,IT / Software,End Use,5.6,1,1,1,1
+RH-2889,15-03-2026,Walk-in,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,51.0,IT / Software,Investment,1.3,2,0,1,0
+RH-3029,02-03-2026,Walk-in,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,47.0,IT / Software,Investment,6.3,5,0,1,1
+RH-2888,06-03-2026,Channel Partner,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,49.0,Government,Investment,31.6,5,0,0,0
+RH-3064,21-01-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,37.0,IT / Software,End Use,,3,0,1,1
+RH-2704,28-03-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,45.0,Business Owner,End Use,5.9,6,1,1,1
+RH-3060,28-03-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,30.0,Doctor,End Use,4.1,3,1,0,0
+RH-3020,12-05-2026,Referral,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,36.0,Doctor,End Use,5.6,6,0,0,0
+RH-2660,01-03-2026,Referral,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,34.0,IT / Software,End Use,1.7,8,1,1,0
+RH-3071,30-01-2026,MagicBricks,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,25.0,IT / Software,End Use,13.5,7,1,1,0
+RH-2964,26-01-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,43.0,IT / Software,End Use,,4,0,1,0
+RH-2774,05-02-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,47.0,IT / Software,End Use,1.4,4,1,0,0
+RH-2799,08-03-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,38.0,IT / Software,End Use,2.6,1,1,0,0
+RH-2832,25-01-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,1.2 Cr - 1.8 Cr,31.0,Other Salaried,Investment,3.1,2,0,0,0
+RH-2884,12-06-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3.5 BHK,Above 1.8 Cr,42.0,Business Owner,Investment,2.0,7,1,1,0
+RH-2837,20-06-2026,99acres,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,40.0,IT / Software,Investment,4.4,5,1,0,0
+RH-2723,31-05-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,29.0,IT / Software,End Use,7.5,4,1,1,1
+RH-2616,14-04-2026,MagicBricks,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,24.0,IT / Software,End Use,5.9,6,1,0,0
+RH-2991,10-05-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,29.0,Finance / Banking,Investment,4.6,2,1,1,0
+RH-2821,01-02-2026,facebook,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,47.0,NRI,End Use,,5,1,1,0
+RH-2949,07-01-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,26.0,IT / Software,Investment,1.3,1,1,0,0
+RH-2743,01-04-2026,Walk-in,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,43.0,NRI,End Use,9.4,1,1,1,1
+RH-3094,18-05-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,44.0,IT / Software,Investment,4.2,5,0,0,0
+RH-2870,26-06-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,45.0,IT / Software,Investment,312.0,2,0,1,1
+RH-3004,04-03-2026,Housing.com,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,41.0,Business Owner,Investment,11.3,3,0,0,0
+RH-2982,07-05-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,24.0,IT / Software,End Use,2.0,3,0,0,0
+RH-2989,06-02-2026,Housing.com,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,80 L - 1.2 Cr,27.0,NRI,Investment,,6,1,1,0
+RH-2790,20-04-2026,Facebook,Renaissance Halcyon,Malleshwaram,3 BHK,80 L - 1.2 Cr,35.0,IT / Software,Investment,1.6,9,0,0,0
+RH-2867,13-05-2026,Walk-in,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,39.0,Government,End Use,3.0,7,0,1,1
+RH-2604,29-05-2026,Channel Partner,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,49.0,IT / Software,End Use,2.7,1,1,1,1
+RH-3010,14-01-2026,Walk-in,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,37.0,NRI,End Use,0.3,4,1,1,1
+RH-2753,04-05-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,35.0,IT / Software,End Use,6.7,1,1,1,0
+RH-3045,13-01-2026,channel partner,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,30.0,IT / Software,Investment,18.8,3,1,0,0
+RH-2626,09-01-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,4 BHK,1.2 Cr - 1.8 Cr,49.0,IT / Software,End Use,5.0,1,1,1,0
+RH-2908,05-04-2026,99acres,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,38.0,Other Salaried,End Use,3.5,8,1,0,0
+RH-2858,01-02-2026,Walk-in,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,28.0,Business Owner,Investment,,0,0,1,0
+RH-2746,27-06-2026,Walk-in,Renaissance Grandeur,Yeshwanthpur,2 BHK,1.2 Cr - 1.8 Cr,32.0,,End Use,1.3,2,0,1,1
+RH-2820,17-03-2026,Referral,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,41.0,IT / Software,Investment,3.0,2,1,1,1
+RH-2644,12-06-2026,Channel Partner,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,43.0,NRI,End Use,4.1,3,0,1,1
+RH-2620,09-06-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,41.0,IT / Software,Investment,3.1,1,0,1,1
+RH-2965,29-01-2026,Google Ads,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,32.0,Government,Investment,3.7,5,1,0,0
+RH-2868,21-01-2026,Instagram,Renaissance Reserva,Yelahanka,3.5 BHK,Above 1.8 Cr,38.0,IT / Software,End Use,1.7,5,1,0,0
+RH-2940,29-05-2026,Facebook,Renaissance Reserva,Yelahanka,4 BHK,1.2 Cr - 1.8 Cr,40.0,IT / Software,Investment,8.3,4,1,0,0
+RH-2661,19-05-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,43.0,Finance / Banking,End Use,25.8,8,0,1,1
+RH-2633,17-02-2026,Facebook,Renaissance Jagruti,Bagalur Road,3 BHK,Above 1.8 Cr,43.0,IT / Software,End Use,15.0,0,1,0,0
+RH-2729,17-05-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,80 L - 1.2 Cr,43.0,Business Owner,End Use,2.1,3,0,1,1
+RH-2971,13-05-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,59.0,NRI,Investment,11.2,1,1,1,0
+RH-2713,15-06-2026,Walk-in,Renaissance Halcyon,Malleshwaram,3.5 BHK,Above 1.8 Cr,36.0,Business Owner,End Use,18.7,4,0,1,1
+RH-3043,19-05-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,35.0,NRI,End Use,7.4,3,1,1,0
+RH-2942,19-05-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,41.0,IT / Software,End Use,2.9,2,0,0,0
+RH-2898,18-06-2026,Instagram,Renaissance Reserva,Yelahanka,2 BHK,Above 1.8 Cr,32.0,Finance / Banking,End Use,2.4,23,1,0,0
+RH-3093,23-06-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,26.0,IT / Software,Investment,1.5,5,0,1,1
+RH-2739,24-01-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,42.0,IT / Software,End Use,7.9,5,0,1,0
+RH-2918,24-03-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,38.0,IT / Software,End Use,3.8,1,0,1,0
+RH-2829,28-02-2026,Referral,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,30.0,Business Owner,End Use,2.2,4,1,1,1
+RH-2765,06-03-2026,Referral,Renaissance Jagruti,Bagalur Road,3.5 BHK,80 L - 1.2 Cr,32.0,IT / Software,End Use,6.8,6,0,1,1
+RH-2885,22-03-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,42.0,Finance / Banking,End Use,10.6,3,1,0,0
+RH-2607,24-01-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,,Doctor,End Use,3.3,4,1,1,0
+RH-2847,11-05-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,25.0,IT / Software,End Use,7.5,5,1,0,0
+RH-2957,10-01-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,Below 80 L,39.0,Business Owner,End Use,9.5,4,1,0,0
+RH-2715,30-01-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,32.0,IT / Software,End Use,2.3,5,0,1,1
+RH-2788,17-06-2026,99acres,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,29.0,Business Owner,End Use,3.6,6,0,0,0
+RH-2919,15-06-2026,Instagram,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,38.0,IT / Software,End Use,3.2,4,0,1,1
+RH-2621,25-04-2026,99acres,Renaissance Reserva,Yelahanka,4 BHK,1.2 Cr - 1.8 Cr,,NRI,End Use,0.8,2,1,1,0
+RH-2614,15-02-2026,99acres,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,44.0,IT / Software,Investment,3.0,2,0,1,0
+RH-2969,23-06-2026,MagicBricks,Renaissance Reserva,Yelahanka,2 BHK,Above 1.8 Cr,33.0,Doctor,End Use,16.8,5,1,1,0
+RH-2872,21-02-2026,google ads,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,41.0,IT / Software,End Use,5.2,6,1,0,0
+RH-2656,04-06-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,38.0,Other Salaried,Investment,2.4,2,0,0,0
+RH-3099,07-02-2026,Referral,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,32.0,IT / Software,Investment,17.1,10,0,1,1
+RH-2999,18-05-2026,99acres,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,31.0,Other Salaried,End Use,3.4,7,1,1,1
+RH-3063,21-05-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,31.0,Doctor,End Use,3.9,3,0,1,1
+RH-3092,29-05-2026,Walk-in,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,47.0,IT / Software,End Use,4.7,5,1,1,1
+RH-2737,19-06-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,44.0,Doctor,End Use,6.1,6,1,1,1
+RH-2694,18-04-2026,Referral ,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,54.0,IT / Software,Investment,3.4,3,0,1,0
+RH-3002,07-06-2026,magicbricks,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,1.2 Cr - 1.8 Cr,42.0,Business Owner,End Use,4.1,4,0,1,1
+RH-3069,15-04-2026,Channel Partner,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,42.0,IT / Software,Investment,,2,0,1,1
+RH-2976,13-01-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,24.0,Finance / Banking,End Use,,1,0,0,0
+RH-2674,19-05-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,2 BHK,Below 80 L,31.0,Business Owner,End Use,2.7,3,0,0,0
+RH-2631,17-06-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,2 BHK,1.2 Cr - 1.8 Cr,33.0,Government,Investment,1.1,3,0,0,0
+RH-3077,02-02-2026,99acres,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,47.0,IT / Software,End Use,1.4,4,1,0,0
+RH-2920,07-01-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,3.5 BHK,Above 1.8 Cr,40.0,Government,End Use,2.5,1,1,1,0
+RH-3065,19-03-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,41.0,Government,End Use,3.4,2,1,0,0
+RH-2925,27-06-2026,Housing.com,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,50.0,Government,Investment,4.5,2,1,0,0
+RH-3080,06-01-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,4 BHK,1.2 Cr - 1.8 Cr,33.0,IT / Software,End Use,8.3,2,1,0,0
+RH-2810,25-06-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,37.0,IT / Software,End Use,2.4,0,1,0,0
+RH-2924,12-02-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,37.0,,Investment,9.2,3,0,0,0
+RH-2843,21-02-2026,99acres,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,34.0,Finance / Banking,End Use,,2,1,1,1
+RH-2997,06-02-2026,Google Ads,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,51.0,IT / Software,Investment,4.6,2,0,1,0
+RH-2721,27-05-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,41.0,Finance / Banking,End Use,7.9,3,0,0,0
+RH-2890,02-02-2026,Facebook,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,28.0,Government,End Use,8.9,3,0,0,0
+RH-3078,08-05-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,34.0,IT / Software,End Use,11.5,2,1,0,0
+RH-2800,05-03-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,,IT / Software,End Use,2.5,4,0,0,0
+RH-3096,08-04-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,3 BHK,1.2 Cr - 1.8 Cr,41.0,,End Use,2.9,6,0,0,0
+RH-2762,09-01-2026,99acres,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,40.0,Doctor,Investment,,1,0,0,0
+RH-2804,01-05-2026,Housing.com,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,41.0,Other Salaried,End Use,2.3,5,1,1,1
+RH-3088,08-01-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,43.0,IT / Software,End Use,,3,1,0,0
+RH-2784,15-02-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,2 BHK,Below 80 L,38.0,IT / Software,Investment,1.7,6,0,0,0
+RH-2701,28-05-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,1.2 Cr - 1.8 Cr,39.0,Doctor,End Use,,3,0,1,1
+RH-2654,18-06-2026,Walk-in,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,36.0,NRI,End Use,8.1,1,1,1,1
+RH-2655,21-02-2026,Referral,Renaissance Halcyon,Malleshwaram,3 BHK,Above 1.8 Cr,,Government,Investment,3.1,3,0,1,1
+RH-3035,25-04-2026,Facebook ,Renaissance Grandeur,Yeshwanthpur,2 BHK,80 L - 1.2 Cr,34.0,Government,End Use,5.2,7,1,0,0
+RH-2641,13-06-2026,Housing.com,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,46.0,NRI,Investment,7.8,8,1,1,0
+RH-2922,17-05-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,2 BHK,80 L - 1.2 Cr,36.0,Other Salaried,End Use,2.4,4,0,0,0
+RH-2744,31-03-2026,MagicBricks,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,33.0,IT / Software,End Use,3.6,3,1,0,0
+RH-3018,10-06-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,1.2 Cr - 1.8 Cr,29.0,Finance / Banking,End Use,0.8,4,0,0,0
+RH-2780,17-03-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,45.0,IT / Software,Investment,1.4,9,1,1,1
+RH-2770,05-05-2026,Channel Partner,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,38.0,IT / Software,Investment,,3,0,1,0
+RH-2947,18-04-2026,Referral,Renaissance Halcyon,Malleshwaram,3.5 BHK,Above 1.8 Cr,48.0,,End Use,4.7,1,0,1,0
+RH-2755,23-02-2026,Walk-in,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,43.0,IT / Software,End Use,8.1,5,0,1,1
+RH-2828,10-06-2026,housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Above 1.8 Cr,47.0,Other Salaried,Investment,1.2,3,1,0,0
+RH-2955,13-03-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,32.0,Government,End Use,1.3,2,1,0,0
+RH-2855,20-05-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,37.0,Business Owner,End Use,9.8,4,1,1,0
+RH-2649,12-01-2026,Housing.com,Renaissance Jagruti,Bagalur Road,2 BHK,1.2 Cr - 1.8 Cr,26.0,IT / Software,End Use,2.3,2,0,1,0
+RH-2724,24-04-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,38.0,,End Use,,1,1,1,1
+RH-2632,03-05-2026,Instagram,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,52.0,Finance / Banking,End Use,1.6,2,0,0,0
+RH-2611,20-04-2026,99acres,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,47.0,IT / Software,End Use,3.8,2,0,1,1
+RH-2773,07-04-2026,Google Ads,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,46.0,IT / Software,End Use,1.4,2,1,0,0
+RH-2839,23-01-2026,99acres ,Renaissance Halcyon,Malleshwaram,4 BHK,Below 80 L,49.0,Government,End Use,268.5,2,1,0,0
+RH-2796,16-01-2026,Facebook,Renaissance Jagruti,Bagalur Road,3.5 BHK,1.2 Cr - 1.8 Cr,43.0,IT / Software,Investment,,4,0,0,0
+RH-2750,23-01-2026,Housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,43.0,Other Salaried,End Use,3.1,3,1,1,1
+RH-2834,01-04-2026,Facebook,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,54.0,Finance / Banking,End Use,7.4,0,1,0,0
+RH-2612,16-04-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,4 BHK,1.2 Cr - 1.8 Cr,39.0,Business Owner,End Use,1.9,6,0,1,0
+RH-2851,10-06-2026,Housing.com,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,30.0,,End Use,8.6,2,1,0,0
+RH-2948,01-04-2026,Channel Partner ,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,24.0,Government,End Use,4.2,1,0,0,0
+RH-2702,04-04-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,48.0,Finance / Banking,End Use,2.0,2,1,1,0
+RH-2758,08-02-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,35.0,Other Salaried,End Use,0.8,2,0,0,0
+RH-2802,18-02-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,41.0,Business Owner,Investment,7.7,6,1,1,1
+RH-3028,02-04-2026,Instagram,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,24.0,NRI,End Use,7.8,3,1,0,0
+RH-2779,16-04-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,29.0,Other Salaried,End Use,3.7,6,1,1,1
+RH-2628,17-01-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,31.0,Other Salaried,End Use,14.6,1,1,1,0
+RH-2775,29-03-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,80 L - 1.2 Cr,34.0,Other Salaried,End Use,4.2,2,1,1,0
+RH-2706,07-06-2026,Referral,Renaissance Grandeur,Yeshwanthpur,2 BHK,80 L - 1.2 Cr,37.0,Business Owner,End Use,5.8,6,0,1,1
+RH-2959,31-05-2026,Facebook,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,35.0,Government,End Use,5.8,3,0,0,0
+RH-2803,12-04-2026,Housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Above 1.8 Cr,44.0,IT / Software,End Use,6.3,4,1,1,0
+RH-2977,01-05-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3 BHK,Above 1.8 Cr,34.0,NRI,End Use,2.0,1,1,1,1
+RH-2801,27-02-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,34.0,Other Salaried,End Use,4.1,4,0,0,0
+RH-2682,02-03-2026,Google Ads,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,29.0,Doctor,End Use,2.5,0,1,0,0
+RH-2931,31-03-2026,Housing.com,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,40.0,IT / Software,Investment,,3,1,0,0
+RH-2652,01-03-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,4 BHK,80 L - 1.2 Cr,41.0,Doctor,End Use,6.7,4,1,0,0
+RH-2734,22-05-2026,Instagram,Renaissance Reserva,Yelahanka,4 BHK,1.2 Cr - 1.8 Cr,33.0,Finance / Banking,End Use,2.6,4,1,0,0
+RH-2730,20-04-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,,IT / Software,End Use,5.4,6,0,1,1
+RH-3062,04-04-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,3.5 BHK,80 L - 1.2 Cr,24.0,Finance / Banking,End Use,1.4,6,0,0,0
+RH-2698,06-03-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,25.0,Finance / Banking,End Use,2.9,1,0,1,1
+RH-2871,16-03-2026,Walk-in,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,48.0,Business Owner,Investment,7.1,1,0,0,0
+RH-2819,26-02-2026,99acres,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,40.0,Business Owner,End Use,6.9,6,1,0,0
+RH-2986,13-03-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,37.0,Other Salaried,End Use,1.1,2,1,1,1
+RH-3012,03-03-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,1.2 Cr - 1.8 Cr,45.0,IT / Software,End Use,9.2,8,0,0,0
+RH-2811,13-02-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Above 1.8 Cr,,Business Owner,End Use,5.8,4,1,1,0
+RH-2726,11-04-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,40.0,Finance / Banking,End Use,13.8,4,1,1,1
+RH-2891,06-02-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,,Doctor,End Use,2.9,5,0,1,0
+RH-2705,01-02-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,41.0,Other Salaried,End Use,6.9,5,0,1,0
+RH-2911,21-04-2026,Facebook,Renaissance Jagruti,Bagalur Road,3.5 BHK,80 L - 1.2 Cr,37.0,IT / Software,End Use,4.0,1,0,0,0
+RH-2866,31-05-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,1.2 Cr - 1.8 Cr,39.0,IT / Software,Investment,7.1,0,1,0,0
+RH-2609,08-04-2026,99acres,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,36.0,IT / Software,End Use,4.4,5,0,0,0
+RH-2703,25-04-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,39.0,NRI,End Use,2.4,4,1,1,1
+RH-2812,10-06-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,47.0,Doctor,Investment,,4,1,0,0
+RH-2818,09-04-2026,Facebook,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,40.0,Finance / Banking,End Use,4.3,5,1,1,0
+RH-2677,23-05-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,80 L - 1.2 Cr,34.0,Other Salaried,Investment,20.0,5,1,0,0
+RH-2874,18-04-2026,Housing.com,Renaissance Jagruti,Bagalur Road,2 BHK,1.2 Cr - 1.8 Cr,38.0,IT / Software,End Use,22.6,2,1,0,0
+RH-2608,10-04-2026,Housing.com,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,39.0,,End Use,6.6,4,1,0,0
+RH-2817,09-05-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,44.0,IT / Software,Investment,6.6,2,1,1,0
+RH-2798,16-03-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,52.0,IT / Software,End Use,6.5,4,1,1,1
+RH-2602,31-03-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,45.0,NRI,End Use,2.0,4,0,1,1
+RH-3005,21-04-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,27.0,IT / Software,Investment,7.4,2,1,0,0
+RH-2939,02-06-2026,Referral,Renaissance Grandeur,Yeshwanthpur,4 BHK,80 L - 1.2 Cr,30.0,Doctor,Investment,2.7,5,1,1,1
+RH-2807,27-02-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,24.0,IT / Software,End Use,5.7,6,0,0,0
+RH-2830,22-01-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,44.0,Finance / Banking,End Use,15.8,3,0,1,0
+RH-2877,24-02-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,31.0,IT / Software,End Use,1.2,2,1,1,1
+RH-2797,23-05-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,29.0,IT / Software,End Use,10.3,7,1,0,0
+RH-2625,04-06-2026,Facebook,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,53.0,IT / Software,Investment,1.2,3,0,0,0
+RH-2881,24-03-2026,Instagram,Renaissance Reserva,Yelahanka,4 BHK,80 L - 1.2 Cr,34.0,Business Owner,End Use,6.4,4,1,0,0
+RH-2894,14-02-2026,99acres,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,42.0,IT / Software,End Use,1.9,3,0,1,0
+RH-2795,25-03-2026,Referral,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,39.0,Business Owner,End Use,3.6,4,1,1,1
+RH-3061,17-05-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,37.0,NRI,End Use,8.8,5,1,1,0
+RH-2945,18-03-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,3.5 BHK,Below 80 L,38.0,IT / Software,End Use,1.3,4,0,1,1
+RH-2650,23-02-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,4 BHK,1.2 Cr - 1.8 Cr,25.0,Finance / Banking,End Use,6.9,3,1,0,0
+RH-3040,03-04-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,40.0,Business Owner,End Use,2.2,5,1,1,0
+RH-2685,02-04-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,Below 80 L,35.0,IT / Software,End Use,1.5,3,1,1,0
+RH-2759,14-06-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,43.0,IT / Software,End Use,4.9,4,0,0,0
+RH-2764,14-04-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,43.0,IT / Software,Investment,7.5,1,1,0,0
+RH-3019,30-04-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,Below 80 L,33.0,Other Salaried,Investment,20.4,2,0,0,0
+RH-2622,21-02-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,39.0,Government,End Use,9.8,3,1,1,0
+RH-2662,11-03-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,24.0,Finance / Banking,Investment,1.4,0,1,1,0
+RH-3049,31-03-2026,Housing.com,Renaissance Halcyon,Malleshwaram,3.5 BHK,80 L - 1.2 Cr,56.0,IT / Software,End Use,5.2,4,1,0,0
+RH-2699,16-04-2026,Instagram,Renaissance Jagruti,Bagalur Road,2 BHK,1.2 Cr - 1.8 Cr,37.0,IT / Software,End Use,5.9,2,0,0,0
+RH-2669,21-04-2026,Instagram,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,34.0,NRI,Investment,4.4,4,0,1,0
+RH-2987,11-03-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,39.0,Other Salaried,Investment,1.8,8,0,1,0
+RH-2786,09-04-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,38.0,IT / Software,Investment,18.1,2,0,0,0
+RH-2951,25-03-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,47.0,IT / Software,End Use,0.6,4,1,0,0
+RH-2782,04-04-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,Below 80 L,46.0,IT / Software,End Use,8.3,2,1,1,0
+RH-2944,05-03-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,1.2 Cr - 1.8 Cr,41.0,IT / Software,End Use,5.1,5,1,1,0
+RH-2850,09-04-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,,Business Owner,End Use,25.2,2,1,1,0
+RH-2712,29-05-2026,Facebook,Renaissance Halcyon,Malleshwaram,3 BHK,Above 1.8 Cr,48.0,Doctor,End Use,7.1,3,1,0,0
+RH-2904,04-06-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,50.0,Business Owner,End Use,7.7,2,0,0,0
+RH-2805,05-03-2026,Referral,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,50.0,,End Use,20.3,5,0,1,1
+RH-2695,02-02-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,37.0,Business Owner,Investment,12.0,4,1,1,1
+RH-2751,21-04-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,43.0,Finance / Banking,Investment,2.7,6,1,1,1
+RH-2783,26-05-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,38.0,Business Owner,End Use,2.7,8,0,0,0
+RH-2958,11-03-2026,Housing.com,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,44.0,Doctor,End Use,8.1,6,1,1,1
+RH-3056,05-02-2026,Instagram,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,36.0,Other Salaried,End Use,3.4,2,1,0,0
+RH-2629,10-04-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,27.0,IT / Software,End Use,1.6,2,1,0,0
+RH-2895,21-04-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,35.0,NRI,End Use,1.6,3,0,1,1
+RH-2952,23-02-2026,Instagram ,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,,NRI,Investment,3.2,2,0,1,0
+RH-2838,16-03-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,43.0,NRI,End Use,4.5,4,0,1,1
+RH-3097,15-04-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,39.0,Business Owner,End Use,9.2,4,0,0,0
+RH-3066,26-04-2026,Referral,Renaissance Reserva,Yelahanka,4 BHK,80 L - 1.2 Cr,24.0,Finance / Banking,End Use,2.3,5,0,1,1
+RH-3006,12-01-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,49.0,Finance / Banking,End Use,1.9,3,0,1,1
+RH-2862,17-03-2026,Channel Partner,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,40.0,Finance / Banking,Investment,11.9,3,1,1,1
+RH-3073,31-05-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,24.0,Doctor,Investment,1.3,2,0,1,0
+RH-2716,08-05-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,37.0,IT / Software,End Use,1.6,4,0,1,1
+RH-3046,18-03-2026,99acres,Renaissance Grandeur,Yeshwanthpur,2 BHK,Above 1.8 Cr,42.0,IT / Software,Investment,3.8,6,1,1,0
+RH-2686,16-05-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,37.0,,End Use,5.2,3,0,0,0
+RH-3052,13-01-2026,Walk-in,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,24.0,Business Owner,Investment,4.2,3,0,1,1
+RH-3025,12-04-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,40.0,IT / Software,Investment,10.5,3,1,0,0
+RH-2910,11-03-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,39.0,IT / Software,End Use,14.8,3,1,0,0
+RH-3060,28-03-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,30.0,Doctor,End Use,4.1,3,1,0,0
+RH-2646,09-01-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,27.0,,End Use,18.2,6,1,1,1
+RH-2603,20-03-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,1.2 Cr - 1.8 Cr,42.0,,End Use,3.9,1,1,0,0
+RH-2907,06-01-2026,Instagram,Renaissance Jagruti,Bagalur Road,3.5 BHK,80 L - 1.2 Cr,36.0,Other Salaried,End Use,3.3,2,0,0,0
+RH-2835,28-01-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,38.0,IT / Software,End Use,8.8,3,0,1,0
+RH-2630,15-05-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,1.2 Cr - 1.8 Cr,59.0,Business Owner,End Use,3.2,2,1,0,0
+RH-2754,11-02-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,37.0,IT / Software,End Use,7.2,3,1,0,0
+RH-2913,16-01-2026,Facebook,Renaissance Reserva,Yelahanka,4 BHK,Below 80 L,43.0,Other Salaried,Investment,6.3,3,0,0,0
+RH-2916,22-06-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,35.0,Finance / Banking,End Use,3.0,3,0,1,0
+RH-2651,29-04-2026,Referral,Renaissance Jagruti,Bagalur Road,2 BHK,1.2 Cr - 1.8 Cr,,Business Owner,Investment,8.0,5,0,0,0
+RH-2636,08-02-2026,Referral,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,42.0,IT / Software,Investment,7.5,3,1,1,1
+RH-2697,06-04-2026,Instagram,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,24.0,Doctor,End Use,6.2,3,0,0,0
+RH-2879,11-02-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,2 BHK,Above 1.8 Cr,42.0,Business Owner,End Use,2.7,2,0,1,1
+RH-2613,01-02-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,36.0,,End Use,13.7,2,1,0,0
+RH-2763,19-03-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,,Finance / Banking,End Use,11.3,3,1,1,1
+RH-2658,14-02-2026,Housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,Below 80 L,31.0,Finance / Banking,End Use,,4,0,1,1
+RH-2663,29-01-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,Above 1.8 Cr,35.0,Other Salaried,Investment,21.3,7,1,0,0
+RH-2833,22-04-2026,Housing.com,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,37.0,Business Owner,Investment,16.2,4,1,0,0
+RH-2896,04-03-2026,Referral,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,51.0,IT / Software,Investment,3.6,3,1,0,0
+RH-3001,03-05-2026,Facebook,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,41.0,IT / Software,End Use,7.9,4,1,1,0
+RH-3079,18-04-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Above 1.8 Cr,35.0,IT / Software,End Use,15.9,6,0,0,0
+RH-2865,25-05-2026,Instagram,Renaissance Jagruti,Bagalur Road,3.5 BHK,Below 80 L,34.0,Finance / Banking,End Use,2.2,3,1,0,0
+RH-2897,28-03-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,43.0,Business Owner,End Use,9.2,1,0,0,0
+RH-2678,19-02-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,29.0,NRI,End Use,12.8,3,1,0,0
+RH-2645,12-02-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,80 L - 1.2 Cr,24.0,NRI,End Use,2.2,5,1,1,1
+RH-2757,14-06-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,43.0,Other Salaried,Investment,5.0,6,1,1,1
+RH-2624,11-04-2026,referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,Above 1.8 Cr,28.0,IT / Software,Investment,5.2,6,0,1,1
+RH-2915,28-04-2026,Google Ads,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,38.0,Other Salaried,End Use,8.4,2,1,0,0
+RH-2856,13-03-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,40.0,IT / Software,End Use,1.6,0,0,1,1
+RH-3026,02-04-2026,MagicBricks,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,41.0,Other Salaried,End Use,5.0,5,1,1,1
+RH-2941,02-04-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,49.0,IT / Software,End Use,0.9,4,1,1,1
+RH-3021,02-02-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,45.0,Other Salaried,Investment,4.0,2,1,0,0
+RH-2950,07-04-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,39.0,,End Use,23.9,3,0,0,0
+RH-2917,06-05-2026,channel partner,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,52.0,Finance / Banking,End Use,4.2,3,0,1,1
+RH-2722,31-03-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,37.0,NRI,End Use,5.4,2,0,1,1
+RH-2666,21-06-2026,Instagram,Renaissance Halcyon,Malleshwaram,4 BHK,80 L - 1.2 Cr,31.0,Doctor,End Use,1.4,2,1,0,0
+RH-2794,27-03-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,38.0,IT / Software,End Use,6.0,5,1,1,1
+RH-2777,08-02-2026,Facebook,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,42.0,Doctor,End Use,2.5,5,1,0,0
+RH-2806,02-05-2026,Channel Partner,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,32.0,,Investment,10.4,3,0,1,0
+RH-2727,17-04-2026,99acres,Renaissance Reserva,Yelahanka,3 BHK,Below 80 L,40.0,IT / Software,Investment,3.5,5,0,0,0
+RH-2946,16-04-2026,MagicBricks,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,34.0,IT / Software,End Use,12.0,1,1,1,1
+RH-2905,16-06-2026,99acres,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,28.0,IT / Software,Investment,4.7,3,0,1,1
+RH-2936,12-05-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,33.0,NRI,End Use,,2,1,1,1
+RH-2600,06-05-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,42.0,Finance / Banking,Investment,6.1,4,0,0,0
+RH-2826,10-01-2026,Google Ads,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,49.0,IT / Software,End Use,4.1,3,1,1,1
+RH-3055,27-03-2026,Facebook,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,39.0,IT / Software,End Use,2.2,5,0,1,0
+RH-3047,15-03-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,Below 80 L,39.0,IT / Software,End Use,3.4,4,1,0,0
+RH-2849,25-01-2026,Housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,44.0,IT / Software,End Use,3.2,3,1,0,0
+RH-2708,09-04-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,37.0,IT / Software,End Use,4.0,3,1,1,1
+RH-2793,26-03-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,3 BHK,Above 1.8 Cr,38.0,Other Salaried,End Use,3.1,1,1,1,0
+RH-2605,14-04-2026,Referral,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,35.0,IT / Software,End Use,6.5,8,0,1,1
+RH-2860,07-04-2026,Google Ads,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,41.0,Other Salaried,End Use,5.2,5,1,1,0
+RH-3050,24-04-2026,Instagram,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,28.0,IT / Software,End Use,2.8,5,0,0,0
+RH-3075,15-06-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,39.0,Business Owner,Investment,0.9,2,1,0,0
+RH-3058,29-01-2026,Referral,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,33.0,Finance / Banking,End Use,2.0,4,1,1,1
+RH-2659,31-03-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,,Doctor,Investment,13.1,7,1,1,1
+RH-2647,28-04-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,,Other Salaried,Investment,2.4,9,0,1,0
+RH-2902,06-02-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,80 L - 1.2 Cr,47.0,Business Owner,End Use,7.5,3,1,1,1
+RH-3098,11-05-2026,Channel Partner,Renaissance Halcyon,Malleshwaram,3.5 BHK,Above 1.8 Cr,42.0,Business Owner,End Use,3.9,4,0,1,0
+RH-2720,18-04-2026,walk-in,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,42.0,IT / Software,Investment,5.0,4,0,1,1
+RH-2886,10-06-2026,MagicBricks,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,42.0,IT / Software,End Use,1.5,3,1,1,0
+RH-2846,03-03-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,1.2 Cr - 1.8 Cr,27.0,Other Salaried,Investment,,2,0,0,0
+RH-3070,09-01-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,50.0,IT / Software,End Use,0.6,7,0,1,0
+RH-2766,06-03-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,47.0,Other Salaried,Investment,5.7,3,1,1,0
+RH-2912,06-02-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,Below 80 L,40.0,IT / Software,End Use,18.4,2,0,0,0
+RH-2972,11-02-2026,Google Ads,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,41.0,IT / Software,End Use,,1,1,1,0
+RH-2809,15-03-2026,Housing.com,Renaissance Reserva,Yelahanka,4 BHK,1.2 Cr - 1.8 Cr,29.0,Doctor,Investment,6.2,3,1,0,0
+RH-2953,27-06-2026,Housing.com,Renaissance Reserva,Yelahanka,2 BHK,Above 1.8 Cr,37.0,Doctor,End Use,7.9,3,1,1,0
+RH-2822,01-02-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,56.0,Doctor,End Use,11.0,4,0,0,0
+RH-2899,24-01-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,1.2 Cr - 1.8 Cr,40.0,Other Salaried,Investment,1.5,1,1,0,0
+RH-2813,18-04-2026,Walk-in,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Above 1.8 Cr,40.0,NRI,End Use,3.9,6,0,1,1
+RH-2990,09-04-2026,Referral,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,39.0,IT / Software,Investment,68.6,3,0,1,1
+RH-2954,19-04-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,40.0,NRI,Investment,3.0,4,1,0,0
+RH-2984,07-01-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,24.0,Business Owner,Investment,1.3,0,1,1,0
+RH-2642,13-01-2026,99acres,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,43.0,IT / Software,End Use,7.4,2,0,1,0
+RH-2994,13-04-2026,Walk-in,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,30.0,Finance / Banking,End Use,4.1,5,1,1,1
+RH-3033,07-02-2026,Walk-in,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,24.0,IT / Software,End Use,3.8,2,1,1,1
+RH-2968,09-06-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,48.0,Finance / Banking,Investment,4.7,2,1,1,0
+RH-2676,05-02-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Below 80 L,33.0,IT / Software,Investment,16.9,2,1,0,0
+RH-2995,18-04-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,Above 1.8 Cr,28.0,Other Salaried,End Use,4.6,4,0,0,0
+RH-3053,17-04-2026,Referral,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,32.0,IT / Software,Investment,2.5,7,1,0,0
+RH-2673,29-05-2026,99acres,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,27.0,IT / Software,End Use,4.1,3,1,1,1
+RH-3007,19-06-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,45.0,IT / Software,End Use,5.3,2,1,1,0
+RH-3085,30-04-2026,Referral,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,37.0,IT / Software,Investment,5.6,4,1,1,1
+RH-3030,30-04-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,30.0,IT / Software,End Use,3.3,4,0,1,1
+RH-3014,19-04-2026,referral,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,41.0,Doctor,End Use,1.5,5,0,1,1
+RH-2752,11-04-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,2 BHK,80 L - 1.2 Cr,49.0,IT / Software,Investment,12.4,4,0,0,0
+RH-2632,03-05-2026,Instagram,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,52.0,Finance / Banking,End Use,1.6,2,0,0,0
+RH-2615,27-03-2026,Housing.com,Renaissance Reserva,Yelahanka,3 BHK,Below 80 L,35.0,Business Owner,End Use,3.0,3,0,0,0
+RH-2707,01-05-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,36.0,Finance / Banking,End Use,7.8,2,1,0,0
+RH-3091,29-05-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,42.0,Other Salaried,Investment,1.8,5,1,1,0
+RH-2747,03-03-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,,,Investment,9.5,6,1,0,0
+RH-2854,16-05-2026,Housing.com,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,Below 80 L,32.0,IT / Software,Investment,3.1,5,1,1,1
+RH-3031,23-01-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,45.0,Finance / Banking,End Use,,1,0,0,0
+RH-2635,21-05-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,41.0,Other Salaried,Investment,,3,0,0,0
+RH-2825,17-05-2026,Referral,Renaissance Jagruti,Bagalur Road,2 BHK,Above 1.8 Cr,32.0,IT / Software,End Use,11.3,1,0,1,0
+RH-2772,10-02-2026,Housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,49.0,Finance / Banking,End Use,1.0,4,1,1,0
+RH-2979,17-03-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,33.0,IT / Software,End Use,6.7,1,1,0,0
+RH-2617,22-05-2026,Google Ads,Renaissance Jagruti,Bagalur Road,2 BHK,1.2 Cr - 1.8 Cr,32.0,IT / Software,End Use,2.5,2,1,0,0
+RH-2943,04-04-2026,magicbricks,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,26.0,IT / Software,End Use,12.5,4,1,1,0
+RH-2756,14-05-2026,Referral,Renaissance Jagruti,Bagalur Road,4 BHK,Below 80 L,32.0,Finance / Banking,End Use,16.5,1,0,1,1
+RH-3087,05-03-2026,99acres,Renaissance Grandeur,Yeshwanthpur,2 BHK,1.2 Cr - 1.8 Cr,32.0,Finance / Banking,End Use,3.6,7,0,1,1
+RH-3015,04-05-2026,Channel Partner,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,27.0,Finance / Banking,End Use,4.4,4,1,1,0
+RH-3003,23-04-2026,Housing.com,Renaissance Jagruti,Bagalur Road,2 BHK,1.2 Cr - 1.8 Cr,35.0,Business Owner,End Use,3.2,4,0,1,0
+RH-3083,31-05-2026,Instagram,Renaissance Halcyon,Malleshwaram,3 BHK,Above 1.8 Cr,47.0,Doctor,Investment,1.5,4,0,0,0
+RH-3024,20-04-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3 BHK,Above 1.8 Cr,28.0,IT / Software,Investment,1.4,3,0,0,0
+RH-2966,17-06-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,37.0,IT / Software,End Use,6.3,1,1,1,0
+RH-2808,16-02-2026,99acres,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,25.0,Finance / Banking,End Use,7.6,4,1,1,1
+RH-2664,11-01-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,25.0,NRI,Investment,2.0,6,1,1,0
+RH-2610,24-03-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,45.0,Doctor,End Use,6.3,5,0,0,0
+RH-3036,06-03-2026,channel partner,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,42.0,Doctor,Investment,1.3,6,1,1,1
+RH-2711,26-02-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,40.0,IT / Software,Investment,5.9,2,1,1,0
+RH-3067,20-02-2026,Referral,Renaissance Grandeur,Yeshwanthpur,2 BHK,Below 80 L,31.0,IT / Software,End Use,4.5,2,1,1,0
+RH-3042,10-01-2026,Walk-in,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,26.0,Other Salaried,End Use,2.8,3,0,1,1
+RH-3037,21-04-2026,referral,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,41.0,Government,End Use,4.4,3,0,1,0
+RH-2693,04-03-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,39.0,IT / Software,End Use,7.8,2,0,0,0
+RH-3076,03-02-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,31.0,Other Salaried,Investment,5.7,6,0,0,0
+RH-2893,19-03-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,24.0,IT / Software,End Use,0.9,5,1,1,1
+RH-2861,06-06-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,34.0,NRI,End Use,,5,1,0,0
+RH-2700,25-05-2026,MagicBricks,Renaissance Reserva,Yelahanka,2 BHK,Above 1.8 Cr,42.0,Business Owner,End Use,1.9,1,0,1,1
+RH-2767,24-05-2026,99acres,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,46.0,Government,End Use,6.7,2,0,0,0
+RH-2665,17-03-2026,99acres,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,48.0,Finance / Banking,End Use,40.1,2,1,1,0
+RH-2914,30-01-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,2 BHK,80 L - 1.2 Cr,26.0,NRI,End Use,3.5,4,1,1,1
+RH-2841,21-04-2026,99acres,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,35.0,IT / Software,End Use,1.3,1,1,0,0
+RH-2960,25-01-2026,Facebook,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,42.0,Finance / Banking,End Use,4.5,5,1,0,0
+RH-3013,28-06-2026,Walk-in,Renaissance Reserva,Yelahanka,4 BHK,80 L - 1.2 Cr,45.0,Doctor,End Use,1.6,3,0,1,0
+RH-2606,18-06-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,39.0,IT / Software,Investment,4.5,2,1,0,0
+RH-2749,20-03-2026,Referral,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,39.0,IT / Software,Investment,11.8,5,0,1,1
+RH-3081,22-06-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,35.0,IT / Software,End Use,3.1,5,1,1,0
+RH-2996,14-04-2026,Instagram,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,48.0,Other Salaried,End Use,1.8,9,0,0,0
+RH-2967,11-03-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,4 BHK,80 L - 1.2 Cr,48.0,Other Salaried,End Use,5.5,4,0,0,0
+RH-3074,10-04-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,34.0,Business Owner,End Use,8.7,4,1,1,1
+RH-2962,28-02-2026,Google Ads,Renaissance Jagruti,Bagalur Road,3.5 BHK,80 L - 1.2 Cr,37.0,IT / Software,End Use,8.6,2,1,0,0
+RH-2748,27-02-2026,Housing.com,Renaissance Reserva,Yelahanka,3.5 BHK,1.2 Cr - 1.8 Cr,38.0,Business Owner,Investment,19.3,3,1,0,0
+RH-2998,11-01-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,40.0,IT / Software,End Use,2.8,4,1,1,1
+RH-3027,18-05-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,39.0,Other Salaried,End Use,5.4,4,1,0,0
+RH-2852,05-02-2026,Google Ads,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,26.0,NRI,Investment,18.7,2,0,0,0
+RH-2921,22-01-2026,Facebook,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,37.0,NRI,End Use,11.8,2,1,0,0
+RH-2785,25-02-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,33.0,IT / Software,End Use,,2,0,0,0
+RH-2741,15-02-2026,Referral,Renaissance Grandeur,Yeshwanthpur,4 BHK,Below 80 L,39.0,Other Salaried,End Use,0.5,1,1,1,0
+RH-2732,16-02-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,44.0,Government,End Use,10.7,4,1,0,0
+RH-2956,23-02-2026,Instagram,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,,NRI,Investment,3.2,7,1,0,0
+RH-2718,28-06-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,37.0,Finance / Banking,End Use,5.0,6,1,1,0
+RH-2844,02-04-2026,Referral,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,34.0,IT / Software,End Use,4.3,6,0,1,0
+RH-2887,21-05-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,4 BHK,1.2 Cr - 1.8 Cr,46.0,IT / Software,End Use,0.9,3,1,1,1
+RH-2974,15-06-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,,Finance / Banking,End Use,2.5,3,0,1,1
+RH-2719,13-03-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,50.0,Finance / Banking,End Use,30.0,6,0,0,0
+RH-3084,29-03-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,3.5 BHK,80 L - 1.2 Cr,37.0,NRI,Investment,10.3,1,1,1,0
+RH-2638,22-02-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,37.0,Business Owner,End Use,5.3,3,1,0,0
+RH-3034,04-04-2026,Channel Partner,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,39.0,Business Owner,End Use,2.9,4,1,1,1
+RH-3095,09-02-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,Above 1.8 Cr,41.0,Business Owner,End Use,11.8,3,0,0,0
+RH-2906,01-02-2026,MagicBricks,Renaissance Halcyon,Malleshwaram,3.5 BHK,80 L - 1.2 Cr,41.0,IT / Software,Investment,13.7,4,1,0,0
+RH-2684,24-02-2026,Referral,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,80 L - 1.2 Cr,33.0,Other Salaried,End Use,11.7,2,1,1,1
+RH-2824,07-01-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,36.0,Business Owner,End Use,0.5,4,1,1,0
+RH-2619,18-02-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,40.0,Government,Investment,,4,1,0,0
+RH-2672,22-03-2026,facebook,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,33.0,NRI,Investment,2.2,2,0,1,1
+RH-2675,05-06-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,1.2 Cr - 1.8 Cr,30.0,Business Owner,End Use,1.2,5,0,0,0
+RH-2980,15-03-2026,Facebook,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,39.0,Business Owner,Investment,10.5,2,0,0,0
+RH-2961,19-02-2026,Housing.com,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,80 L - 1.2 Cr,29.0,Finance / Banking,End Use,3.6,2,0,0,0
+RH-3082,03-04-2026,99acres,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,34.0,NRI,End Use,9.4,4,0,0,0
+RH-2864,17-06-2026,99acres,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,38.0,Business Owner,End Use,7.1,1,1,0,0
+RH-2640,12-03-2026,Instagram,Renaissance Halcyon,Malleshwaram,3.5 BHK,80 L - 1.2 Cr,37.0,Finance / Banking,End Use,,3,0,0,0
+RH-3032,08-02-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,28.0,Other Salaried,End Use,5.2,1,1,1,0
+RH-2710,21-01-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,4 BHK,1.2 Cr - 1.8 Cr,45.0,NRI,End Use,4.6,3,1,0,0
+RH-2903,26-03-2026,Google Ads,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,34.0,Business Owner,End Use,1.9,6,1,0,0
+RH-3059,30-01-2026,Walk-in,Renaissance Halcyon,Malleshwaram,3 BHK,Above 1.8 Cr,52.0,Finance / Banking,Investment,1.6,5,0,1,1
+RH-2648,16-04-2026,Housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,1.2 Cr - 1.8 Cr,49.0,NRI,End Use,1.9,4,0,1,0
+RH-2618,12-02-2026,Channel Partner,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,24.0,IT / Software,End Use,2.1,4,1,0,0
+RH-2643,09-03-2026,Google Ads,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,36.0,IT / Software,Investment,,1,1,1,0
+RH-2873,18-01-2026,Referral,Renaissance Jagruti,Bagalur Road,3 BHK,1.2 Cr - 1.8 Cr,36.0,IT / Software,Investment,1.1,31,1,1,0
+RH-3022,21-03-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,51.0,Other Salaried,End Use,2.5,5,1,1,0
+RH-2690,27-06-2026,MagicBricks,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,28.0,Other Salaried,End Use,0.8,4,0,1,1
+RH-2973,26-01-2026,MagicBricks,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,47.0,IT / Software,Investment,1.7,4,0,1,0
+RH-2755,23-02-2026,Walk-in,Renaissance Grandeur,Yeshwanthpur,3 BHK,1.2 Cr - 1.8 Cr,43.0,IT / Software,End Use,8.1,5,0,1,1
+RH-2875,03-03-2026,Instagram,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,24.0,IT / Software,End Use,2.5,7,1,0,0
+RH-2934,13-03-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,53.0,Government,Investment,1.9,6,0,0,0
+RH-2760,31-03-2026,Housing.com,Renaissance Grandeur,Yeshwanthpur,2 BHK,80 L - 1.2 Cr,43.0,Government,Investment,2.5,2,1,0,0
+RH-2714,04-06-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,,Business Owner,End Use,7.5,2,1,1,1
+RH-2928,16-01-2026,Google Ads,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,50.0,IT / Software,End Use,24.3,2,0,0,0
+RH-2668,31-03-2026,Channel Partner,Renaissance Grandeur,Yeshwanthpur,2 BHK,80 L - 1.2 Cr,28.0,IT / Software,Investment,2.0,7,0,1,0
+RH-2815,20-01-2026,Channel Partner,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,41.0,IT / Software,Investment,2.0,2,0,1,1
+RH-2992,30-03-2026,Instagram,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,31.0,Government,End Use,2.0,2,1,0,0
+RH-2731,08-01-2026,99acres ,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,30.0,IT / Software,End Use,11.0,3,1,1,1
+RH-2601,05-01-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,53.0,IT / Software,End Use,1.5,6,1,1,1
+RH-2787,15-05-2026,Housing.com,Renaissance Jagruti,Bagalur Road,3.5 BHK,Below 80 L,33.0,Other Salaried,End Use,10.7,2,1,1,0
+RH-2827,07-01-2026,instagram,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,24.0,Business Owner,End Use,8.2,1,1,0,0
+RH-2778,06-05-2026,Instagram ,Renaissance Reserva,Yelahanka,4 BHK,1.2 Cr - 1.8 Cr,45.0,IT / Software,End Use,5.9,0,1,0,0
+RH-2927,25-05-2026,99acres ,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,39.0,Government,End Use,1.5,6,1,1,1
+RH-2781,19-03-2026,Housing.com,Renaissance Jagruti,Bagalur Road,3 BHK,80 L - 1.2 Cr,27.0,Doctor,End Use,1.3,4,1,0,0
+RH-2733,23-02-2026,Google Ads,Renaissance Reserva,Yelahanka,3.5 BHK,80 L - 1.2 Cr,35.0,IT / Software,End Use,6.1,6,1,1,0
+RH-2823,11-02-2026,Referral,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,39.0,IT / Software,End Use,6.7,3,1,1,1
+RH-2848,26-05-2026,Referral,Renaissance Halcyon,Malleshwaram,3.5 BHK,Above 1.8 Cr,28.0,NRI,End Use,,7,1,1,1
+RH-2883,08-05-2026,google ads,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,34.0,Doctor,End Use,2.6,2,0,0,0
+RH-2768,12-01-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,Above 1.8 Cr,48.0,IT / Software,Investment,11.3,1,0,0,0
+RH-3048,05-01-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,32.0,IT / Software,End Use,2.6,5,0,1,0
+RH-2935,09-04-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,45.0,Other Salaried,Investment,,3,1,0,0
+RH-2908,05-04-2026,99acres,Renaissance Reserva,Yelahanka,2 BHK,80 L - 1.2 Cr,38.0,Other Salaried,End Use,3.5,8,1,0,0
+RH-2863,13-05-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3 BHK,Above 1.8 Cr,30.0,Government,Investment,3.7,4,0,0,0
+RH-2742,13-02-2026,MagicBricks,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,35.0,IT / Software,Investment,2.0,3,1,0,0
+RH-2845,25-02-2026,Facebook,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,43.0,IT / Software,End Use,,3,1,0,0
+RH-2900,10-04-2026,Referral,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,55.0,IT / Software,End Use,20.0,5,0,0,0
+RH-2627,04-04-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,,IT / Software,End Use,0.8,2,0,1,1
+RH-3041,13-04-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,34.0,IT / Software,End Use,2.3,1,1,0,0
+RH-2738,18-06-2026,Google Ads,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,29.0,IT / Software,Investment,3.5,3,1,1,0
+RH-2963,17-04-2026,Facebook,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,,Other Salaried,End Use,4.4,6,1,1,0
+RH-2689,25-06-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,43.0,IT / Software,End Use,9.2,5,1,0,0
+RH-3072,15-03-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,46.0,IT / Software,End Use,7.9,1,1,0,0
+RH-3011,17-05-2026,Google Ads,Renaissance Reserva,Yelahanka,4 BHK,80 L - 1.2 Cr,50.0,Finance / Banking,End Use,7.1,4,0,1,1
+RH-2623,17-03-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,2 BHK,1.2 Cr - 1.8 Cr,38.0,IT / Software,Investment,1.5,3,1,1,0
+RH-2696,27-04-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,1.2 Cr - 1.8 Cr,48.0,Business Owner,Investment,9.5,2,1,0,0
+RH-2679,19-02-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,1.2 Cr - 1.8 Cr,37.0,IT / Software,End Use,9.2,1,1,0,0
+RH-3086,03-05-2026,Instagram,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,35.0,Business Owner,End Use,14.6,2,1,0,0
+RH-2792,04-02-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3.5 BHK,80 L - 1.2 Cr,30.0,Government,End Use,,4,1,1,0
+RH-2842,11-04-2026,MagicBricks,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,40.0,NRI,End Use,13.6,1,0,1,0
+RH-2970,28-05-2026,Channel Partner,Renaissance Halcyon,Malleshwaram,3 BHK,1.2 Cr - 1.8 Cr,34.0,IT / Software,End Use,3.4,9,1,1,1
+RH-2771,15-02-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,39.0,Business Owner,End Use,,3,1,0,0
+RH-2926,06-01-2026,Referral ,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,45.0,Business Owner,End Use,5.6,4,0,1,0
+RH-2667,12-06-2026,Walk-in,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,29.0,Finance / Banking,Investment,6.0,2,1,0,0
+RH-2745,12-02-2026,Channel Partner,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,,IT / Software,End Use,6.1,4,1,1,1
+RH-3008,18-01-2026,Facebook,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,Below 80 L,41.0,IT / Software,End Use,9.3,1,1,0,0
+RH-3014,19-04-2026,referral,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,41.0,Doctor,End Use,1.5,5,0,1,1
+RH-2681,13-01-2026,Instagram,Renaissance Jagruti,Bagalur Road,2 BHK,80 L - 1.2 Cr,52.0,IT / Software,End Use,2.2,5,1,0,0
+RH-3068,13-04-2026,Instagram,Renaissance Grandeur,Yeshwanthpur,3.5 BHK,80 L - 1.2 Cr,36.0,IT / Software,End Use,13.6,2,0,1,0
+RH-2831,07-06-2026,Referral,Renaissance Halcyon,Malleshwaram,3 BHK,80 L - 1.2 Cr,32.0,Doctor,Investment,6.9,3,1,1,0
+RH-2637,06-04-2026,Instagram,Renaissance Halcyon,Malleshwaram,3 BHK,80 L - 1.2 Cr,40.0,Finance / Banking,Investment,4.5,2,1,0,0
+RH-2930,31-05-2026,Channel Partner,Renaissance Halcyon,Malleshwaram,4 BHK,Above 1.8 Cr,48.0,Doctor,Investment,7.3,9,0,1,0
+RH-2985,15-03-2026,99acres,Renaissance Jagruti,Bagalur Road,4 BHK,80 L - 1.2 Cr,41.0,IT / Software,End Use,22.9,4,1,0,0
+RH-2740,29-04-2026,MagicBricks,Renaissance Grandeur,Yeshwanthpur,4 BHK,1.2 Cr - 1.8 Cr,33.0,Doctor,End Use,14.8,5,1,1,1
+RH-2634,25-04-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,36.0,Finance / Banking,End Use,1.8,6,1,1,1
+RH-2988,18-02-2026,Housing.com,Renaissance Halcyon,Malleshwaram,3 BHK,Above 1.8 Cr,49.0,Other Salaried,End Use,5.2,3,1,1,0
+RH-2725,24-02-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,37.0,Business Owner,End Use,1.7,5,1,0,0
+RH-2836,23-06-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,28.0,IT / Software,Investment,2.4,4,0,0,0
+RH-2901,21-06-2026,Walk-in,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,45.0,Finance / Banking,End Use,8.3,4,0,1,1
+RH-3016,30-03-2026,Referral,Renaissance Jagruti,Bagalur Road,2 BHK,Below 80 L,25.0,Finance / Banking,Investment,5.3,3,0,1,0
+RH-2853,05-01-2026,Housing.com,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,44.0,Other Salaried,End Use,2.4,2,1,1,0
+RH-2776,08-02-2026,Housing.com,Renaissance Reserva,Yelahanka,3 BHK,Above 1.8 Cr,33.0,IT / Software,End Use,1.2,5,1,0,0
+RH-2692,11-01-2026,Instagram,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,48.0,IT / Software,End Use,6.0,27,1,0,0
+RH-2709,06-01-2026,Instagram,Renaissance Halcyon,Malleshwaram,3.5 BHK,Above 1.8 Cr,42.0,IT / Software,Investment,2.5,4,1,0,0
+RH-2880,09-03-2026,Google Ads,Renaissance Halcyon,Malleshwaram,3.5 BHK,1.2 Cr - 1.8 Cr,31.0,Other Salaried,End Use,5.8,4,1,0,0
+RH-2938,26-02-2026,Referral,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,35.0,Doctor,End Use,8.6,5,0,1,1
+RH-2671,31-05-2026,Facebook,Renaissance Reserva,Yelahanka,3 BHK,1.2 Cr - 1.8 Cr,27.0,Other Salaried,End Use,3.1,7,0,0,0
+RH-2761,03-02-2026,Walk-in,Renaissance Reserva,Yelahanka,2 BHK,1.2 Cr - 1.8 Cr,30.0,Other Salaried,End Use,8.9,3,0,1,1
+RH-2932,09-02-2026,google ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,39.0,Doctor,End Use,7.7,3,0,0,0
+RH-2869,24-06-2026,Instagram,Renaissance Jagruti,Bagalur Road,3 BHK,Below 80 L,53.0,Other Salaried,End Use,0.6,2,0,0,0
+RH-3039,06-01-2026,Walk-in,Renaissance Halcyon,Malleshwaram,3 BHK,Above 1.8 Cr,40.0,IT / Software,End Use,4.3,2,1,0,0
+RH-2937,31-05-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,52.0,IT / Software,End Use,5.8,4,0,1,0
+RH-2691,20-04-2026,Instagram,Renaissance Nature Walk,Rajarajeshwari Nagar,3 BHK,80 L - 1.2 Cr,43.0,IT / Software,Investment,2.8,6,1,1,1
+RH-2680,26-01-2026,99acres,Renaissance Nature Walk,Rajarajeshwari Nagar,2 BHK,80 L - 1.2 Cr,36.0,NRI,End Use,1.6,3,1,1,0
+RH-2791,06-03-2026,Google Ads,Renaissance Grandeur,Yeshwanthpur,3 BHK,80 L - 1.2 Cr,46.0,Business Owner,End Use,5.1,8,1,1,0
+RH-3009,27-04-2026,Google Ads,Renaissance Reserva,Yelahanka,3 BHK,80 L - 1.2 Cr,43.0,IT / Software,End Use,4.4,5,1,1,0
